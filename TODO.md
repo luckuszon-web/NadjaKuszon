@@ -46,21 +46,11 @@ Ifølge reglerne bruges kun ordrette citater, og anbefalinger, der udelukkende h
 
 Brugt nu (ordret, kræver godkendelse): Mille, 27 (tre afsnit), Malou, 25 (uddrag) og en anonym klient.
 
-## Blogindlæg: afventer beslutning
+## Blogindlæg
 
-Forslagene står i `PLAN-ASTROLOGI.md`, afsnit 5. Indtil de er godkendt, er **alle 37 artikler bevaret** med uændrede URL'er.
-
-- [ ] **Sammenlæg:** lyst → bevidst-lyst · erotisk-fantasi-slip-kontrollen → fantasier-graenser · din-hjerne-er-dit-mest-kraftfulde-erotiske-organ → lyst-starter-i-hjernen-men-foeles-i-kroppen
-- [ ] **Fjern med 301:** jeg-taler-ikke-om-mad · vaginisme-vulvodyni · fra-date-til-kaereste · det-et-onsdag
-- [ ] **Små rettelser:** stavefejl i titlerne "Hvad er en sund **reation**?" og "Fra Date til **kæretse**". "$£x"/"s£ksuelle" i utroskab. Tastefejl i graenseloes
-- [ ] **Ny artikel "Hvad er tantra?"** med vidensdelen af den gamle side `/tilbud/tantrayoga/`
-- [ ] **"Intuitiv Bevægelse Øvelse"** findes kun som intro på den gamle side (kortet linkede forkert). Har Nadja den fulde tekst?
-
-Allerede gjort, fordi specifikationen kræver det:
-
-- Spam fjernet fra det-et-onsdag.
-- Opfordringerne til vaginal-terapi fjernet fra vaginisme-vulvodyni ("Vaginal-terapi kan være en løsning!", afsnittet om behandlingen og underskriften "Sexolog, vaginal-terapeut & parterapeut").
-- Sætningen "En sexolog kan også komme med mange inspirationer." fjernet fra lyst.
+- [x] Oprydning gennemført 29. november 2026: 3 artikler sammenlagt, 4 fjernet med viderestilling (se `REDIRECTS.md`), stavefejl rettet i "Hvad er en sund relation?", "utroskab" og "graenseloes" (let korrektur).
+- [ ] **Ny artikel "Hvad er tantra?"** med vidensdelen af den gamle side `/tilbud/tantrayoga/` (tekst findes i `tekstarkiv/`).
+- [ ] **"Intuitiv Bevægelse Øvelse"** findes kun som intro på den gamle side. Har Nadja den fulde tekst?
 
 ## Billeder
 
@@ -97,4 +87,12 @@ Teknisk SEO er på plads (titler under 60 tegn, unikke beskrivelser, canonical, 
 - [ ] **Anmeldelser:** Bed tilfredse klienter om en anmeldelse på Google-profilen – og om lov til at bruge et citat på siden (der findes endnu ingen anbefalinger om astrologi).
 - [x] **Indhold om astrologi:** Tre artikler er skrevet og lagt i kategorien "Astrologi": *Hvad er et fødselshoroskop?*, *Sol, Måne og ascendant* og *Hvad er transitter?* (`src/inspiration-viden/artikler/`).
 - [ ] **Nadja bør læse de tre astrologi-artikler igennem.** De er skrevet i hendes stemme ud fra almen astrologisk viden og tydningerne på siden – ikke af hende selv. Ret gerne formuleringer, så de lyder som hende, og tilføj egne eksempler og erfaringer, som kun hun kan give.
-- [ ] **Bloggen:** Afventer stadig beslutning om at rette stavefejl i titlerne ("reation", "kæretse") og samle/fjerne tynde artikler (se "Blogindlæg: afventer beslutning"). Den næsten tomme artikel "jeg-taler-ikke-om-mad" er sat til `noindex`, så den ikke trækker ned i Google, indtil der er taget stilling.
+- [x] **Bloggen:** Ryddet op (se "Blogindlæg").
+
+## Privatlivspolitik (`/privatlivspolitik/`)
+
+Siden er lavet og linket fra footeren og booking-boksen. Nadja skal bekræfte:
+
+- [ ] **Opbevaringsperioder:** Foreslået 2 år efter seneste tydning for bookinger og fødselsdata, 6 måneder for henvendelser uden booking og 5 år for regnskabsbilag (bogføringsloven). Passer det?
+- [ ] **Formspree og USA:** Formspree behandler data i USA, og jeg kunne ikke finde en offentlig databehandleraftale (DPA) eller oplysning om EU-standardkontraktbestemmelser. Bed Formspree om en DPA (team@formspree.io) – eller overvej en EU-baseret formulartjeneste, hvis de ikke kan levere en.
+- [ ] **Databehandlere:** Bruges der andre tjenester end Formspree, Gmail, Zoom, GitHub, MobilePay og banken (fx et regnskabsprogram)? Så skal de med i listen.

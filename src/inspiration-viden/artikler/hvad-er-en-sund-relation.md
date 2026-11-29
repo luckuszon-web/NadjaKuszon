@@ -1,5 +1,5 @@
 ---
-title: "Hvad er en sund reation?"
+title: "Hvad er en sund relation?"
 description: "En sund relation er ikke fraværet af smerte -men hvordan vi møder den. At være i relation er en rejse ind i os selv og hinanden. Det er her, vi…"
 category: "krop-kaerlighed-relationer"
 order: 24

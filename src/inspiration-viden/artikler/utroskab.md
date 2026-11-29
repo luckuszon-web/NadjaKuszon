@@ -1,6 +1,6 @@
 ---
 title: "Fysisk vs. følelsesmæssig utroskab?"
-description: "Fysisk vs. følelsesmæssig utroskab, hvad gør mest ondt? Utroskab handler ikke kun om $£x. Faktisk kan følelsesmæssig utroskab såre lige så meget, hvis…"
+description: "Fysisk vs. følelsesmæssig utroskab, hvad gør mest ondt? Utroskab handler ikke kun om sex. Faktisk kan følelsesmæssig utroskab såre lige så meget, hvis…"
 category: "krop-kaerlighed-relationer"
 order: 21
 featured: false
@@ -9,11 +9,11 @@ permalink: "/inspiration-viden/utroskab/"
 
 Fysisk vs. følelsesmæssig utroskab, hvad gør mest ondt?
 
-Utroskab handler ikke kun om $£x. Faktisk kan følelsesmæssig utroskab såre lige så meget, hvis ikke mere. Men hvad er forskellen?
+Utroskab handler ikke kun om sex. Faktisk kan følelsesmæssig utroskab såre lige så meget, hvis ikke mere. Men hvad er forskellen?
 
 Fysisk utroskab:
 
-- Involverer s£ksuelle handlinger med en anden end din partner.
+- Involverer seksuelle handlinger med en anden end din partner.
 - Er ofte en klar grænse for mange.
 - Handler tit om lyst og impulser, men kan også dække over dybere udfordringer.
 

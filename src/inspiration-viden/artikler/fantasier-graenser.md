@@ -38,3 +38,17 @@ Mange af os bærer på generationsgammel skam omkring vores seksualitet. Den kan
 Ikke alle fantasier skal udleves. Nogle er mest kraftfulde i dit sind, hvor de kan tænde dig uden at kræve handling. Det er vigtigt at kunne skelne mellem, hvad der er en nysgerrighed, der kan udforskes i virkeligheden, og hvad der bedst bliver i fantasien.
 
 - Når du forstår dine grænser og slipper skammen, skaber du et rum, hvor din lyst kan trives.
+
+## Øvelse: Slip kontrollen og leg med tankerne
+
+Fantasi er som frirum til at udforske lyst uden skam eller begrænsninger. Det er her, alt kan ske, uden regler. Mange undertrykker deres fantasier, fordi de virker “forkerte” eller for vilde. Men din hjerne elsker forbudte tanker, og fantasier kan vække dyb ophidselse.
+
+Sådan gør du:
+
+Tænk tilbage på en fantasi, der engang tændte dig eller opdag en ny. Det behøver ikke være realistisk. Måske handler det om magtspil, blidhed, flere partnere eller blot at være i centrum for nydelse.
+
+Lad fantasien udfolde sig uden at analysere. Hvordan føles det i kroppen? Hvilke dele af dig bliver vækket?
+
+Hvis du føler skam eller tvivl undervejs, så mind dig selv om: Fantasier er et legende frirum, du skal ikke handle på dem i virkeligheden, medmindre du ønsker det. (Læs også om forskellen på at være [grænseudvidende og grænseoverskridende](/inspiration-viden/graenseloes/).)
+
+Fantasier er en kraftfuld vej til dyb ophidselse, især når du giver dig selv lov til at gå derhen, hvor det pirrer mest.

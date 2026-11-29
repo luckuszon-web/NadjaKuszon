@@ -37,19 +37,19 @@ Hver regel findes både med og uden afsluttende skråstreg (fx `/anbefalinger` o
 
 `/inspiration-viden/kategori/astrologi/` oprettes automatisk, så snart der findes en artikel med `category: "astrologi"`.
 
-## Afventer godkendelse (ikke aktive)
+## Fjernede og sammenlagte blogindlæg (aktive siden 29. november 2026)
 
-Disse viderestillinger aktiveres først, hvis forslaget om at fjerne eller sammenlægge artiklen godkendes (se `PLAN-ASTROLOGI.md`, afsnit 5, og `TODO.md`). Til den tid flyttes linjen fra `afventer` til `aktive` i `redirects.json`, og artiklen slettes eller sammenlægges.
-
-| Artikel | → Viderestilles til | Forslag |
+| Artikel | → Viderestilles til | Hvorfor |
 |---|---|---|
-| `/inspiration-viden/jeg-taler-ikke-om-mad/` | `/inspiration-viden/kategori/krop-kaerlighed-relationer/` | Fjern: kun én sætning |
-| `/inspiration-viden/lyst/` | `/inspiration-viden/bevidst-lyst/` | Sammenlæg |
-| `/inspiration-viden/erotisk-fantasi-slip-kontrollen/` | `/inspiration-viden/fantasier-graenser/` | Sammenlæg |
-| `/inspiration-viden/din-hjerne-er-dit-mest-kraftfulde-erotiske-organ/` | `/inspiration-viden/lyst-starter-i-hjernen-men-foeles-i-kroppen/` | Sammenlæg |
-| `/inspiration-viden/vaginisme-vulvodyni/` | `/inspiration-viden/kategori/krop-kaerlighed-relationer/` | Fjern: reklame for gammel ydelse |
-| `/inspiration-viden/fra-date-til-kaereste/` | `/inspiration-viden/haengeparti/` | Fjern: kønsstereotyp |
-| `/inspiration-viden/det-et-onsdag/` | `/inspiration-viden/forventninger/` | Fjern: dateret og ramt af spam |
+| `/inspiration-viden/lyst/` | `/inspiration-viden/bevidst-lyst/` | Sammenlagt (afsnittet "5 ting, der kan skabe bevidst lyst") |
+| `/inspiration-viden/erotisk-fantasi-slip-kontrollen/` | `/inspiration-viden/fantasier-graenser/` | Sammenlagt (afsnittet "Øvelse: Slip kontrollen og leg med tankerne") |
+| `/inspiration-viden/din-hjerne-er-dit-mest-kraftfulde-erotiske-organ/` | `/inspiration-viden/lyst-starter-i-hjernen-men-foeles-i-kroppen/` | Sammenlagt (afsnittet "Din hjerne er dit mest kraftfulde erotiske organ") |
+| `/inspiration-viden/jeg-taler-ikke-om-mad/` | `/inspiration-viden/kategori/krop-kaerlighed-relationer/` | Fjernet: kun én sætning |
+| `/inspiration-viden/vaginisme-vulvodyni/` | `/inspiration-viden/kategori/krop-kaerlighed-relationer/` | Fjernet: reklame for gammel ydelse |
+| `/inspiration-viden/fra-date-til-kaereste/` | `/inspiration-viden/haengeparti/` | Fjernet: kønsstereotyp, dækkes bedre af haengeparti |
+| `/inspiration-viden/det-et-onsdag/` | `/inspiration-viden/forventninger/` | Fjernet: dateret og ramt af spam |
+
+De fjernede tekster findes stadig i Word-arkivet i `tekstarkiv/`.
 
 ## Ved flytning til domænet (GitHub Pages)
 
