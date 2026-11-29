@@ -95,5 +95,6 @@ Teknisk SEO er på plads (titler under 60 tegn, unikke beskrivelser, canonical, 
 - [ ] **Bing Webmaster Tools:** Kan importere opsætningen direkte fra Search Console.
 - [ ] **Google Virksomhedsprofil:** Opret en profil som serviceområde-virksomhed (online/Sjælland, uden offentlig adresse) med link til siden. Det hjælper på søgninger som "astrolog" og "horoskoptydning".
 - [ ] **Anmeldelser:** Bed tilfredse klienter om en anmeldelse på Google-profilen – og om lov til at bruge et citat på siden (der findes endnu ingen anbefalinger om astrologi).
-- [ ] **Indhold om astrologi:** Kategorien "Astrologi" er stadig tom. 2–3 artikler om fx fødselshoroskopet, ascendanten eller transitter vil styrke siden mest af alt på søgninger om astrologi.
+- [x] **Indhold om astrologi:** Tre artikler er skrevet og lagt i kategorien "Astrologi": *Hvad er et fødselshoroskop?*, *Sol, Måne og ascendant* og *Hvad er transitter?* (`src/inspiration-viden/artikler/`).
+- [ ] **Nadja bør læse de tre astrologi-artikler igennem.** De er skrevet i hendes stemme ud fra almen astrologisk viden og tydningerne på siden – ikke af hende selv. Ret gerne formuleringer, så de lyder som hende, og tilføj egne eksempler og erfaringer, som kun hun kan give.
 - [ ] **Bloggen:** Afventer stadig beslutning om at rette stavefejl i titlerne ("reation", "kæretse") og samle/fjerne tynde artikler (se "Blogindlæg: afventer beslutning"). Den næsten tomme artikel "jeg-taler-ikke-om-mad" er sat til `noindex`, så den ikke trækker ned i Google, indtil der er taget stilling.
