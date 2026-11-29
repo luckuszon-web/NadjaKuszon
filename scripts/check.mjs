@@ -34,6 +34,12 @@ for (const p of pages) {
   const nav = p.html.match(/<nav class="nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
   const navItems = (nav.match(/<li>/g) || []).length;
   if (!title) fail(`${p.url}: mangler <title>`);
+  const titleText = (title || "").replace(/&amp;/g, "&");
+  if (titleText.length > 60) fail(`${p.url}: titlen er ${titleText.length} tegn (Google viser ca. 60)`);
+  if (/&amp;amp;|&#/.test(title || "")) fail(`${p.url}: dobbelt-escapet titel`);
+  if (!/<link rel="canonical" href="https:\/\/nadjakuszon\.dk\//.test(p.html)) fail(`${p.url}: mangler canonical`);
+  if (p.url !== "/" && !p.html.includes('"BreadcrumbList"')) fail(`${p.url}: mangler brødkrummer (JSON-LD)`);
+  if (/fonts\.googleapis|fonts\.gstatic/.test(p.html)) fail(`${p.url}: henter skrifter fra Google`);
   if (!desc) fail(`${p.url}: mangler meta-beskrivelse`);
   if (h1 !== 1) fail(`${p.url}: ${h1} H1'er (skal være 1)`);
   if (navItems !== 7) fail(`${p.url}: menuen har ${navItems} punkter (skal være 7)`);
@@ -109,6 +115,10 @@ for (const p of pages) {
 // 6. Guld må ikke bruges til tekst
 const css = fs.readFileSync(path.join(SITE, "assets/css/style.css"), "utf8");
 for (const m of css.matchAll(/(^|[;{\s])color:\s*var\(--gold[^)]*\)/g)) fail(`CSS bruger guld som tekstfarve: ${m[0].trim()}`);
+
+// 6b. Sitemap: alle URL'er har lastmod
+const sitemap = fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8");
+if ((sitemap.match(/<url>/g) || []).length !== (sitemap.match(/<lastmod>/g) || []).length) fail("sitemap.xml: ikke alle URL'er har <lastmod>");
 
 // 7. Viderestillinger: simulér _redirects som Netlify og test alle gamle URL'er
 const rules = fs.readFileSync(path.join(SITE, "_redirects"), "utf8").split("\n")

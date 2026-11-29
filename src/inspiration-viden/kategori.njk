@@ -7,7 +7,6 @@ pagination:
 permalink: "/inspiration-viden/kategori/{{ kategori.slug }}/"
 eleventyComputed:
   title: "{{ kategori.name }}"
-  metaTitle: "{{ kategori.name }} – Viden & inspiration | Nadja Kuszon"
   description: "Artikler af Nadja Kuszon i kategorien {{ kategori.name }}. {{ kategori.intro }}"
 schema: []
 ---
@@ -19,8 +18,9 @@ schema: []
     <p class="hero-lead">{{ kategori.intro }}</p>
   </div>
 </section>
-<section class="section">
+<section class="section" aria-labelledby="artikler-titel">
   <div class="container">
+    <h2 class="visually-hidden" id="artikler-titel">Artikler om {{ kategori.name | lower }}</h2>
     {% set liste = kategori.artikler %}{% include "partials/artikelkort.njk" %}
   </div>
 </section>

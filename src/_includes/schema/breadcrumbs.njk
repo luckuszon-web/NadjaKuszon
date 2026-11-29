@@ -1,0 +1,20 @@
+{#- Brødkrummer til Google: Forside › (Viden & inspiration ›) (kategori ›) side #}
+{%- set crumbs = [{ name: "Forside", url: "/" }] %}
+{%- if page.url.startsWith("/inspiration-viden/") and page.url != "/inspiration-viden/" %}
+{%- set crumbs = (crumbs.push({ name: "Viden & inspiration", url: "/inspiration-viden/" }), crumbs) %}
+{%- if category %}
+{%- set crumbs = (crumbs.push({ name: category | categoryName(categories), url: "/inspiration-viden/kategori/" + category + "/" }), crumbs) %}
+{%- endif %}
+{%- endif %}
+{%- set crumbs = (crumbs.push({ name: (kategori.name if kategori else title), url: page.url }), crumbs) %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {%- for c in crumbs %}
+    { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ c.name | json | safe }}, "item": "{{ c.url | absoluteUrl(site.url) }}" }{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}
+</script>

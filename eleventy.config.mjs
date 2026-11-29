@@ -6,6 +6,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/img": "assets/img" });
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "assets/fonts" });
   eleventyConfig.addPassthroughCopy({
     "src/favicon.ico": "favicon.ico",
     "src/favicon.svg": "favicon.svg",
@@ -34,6 +35,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("absoluteUrl", (path, base) => new URL(path, base).href);
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value));
+  eleventyConfig.addFilter("isoDate", (date) => new Date(date).toISOString().slice(0, 10));
   eleventyConfig.addFilter("categoryName", (slug, categories) => categories.find((c) => c.slug === slug)?.name ?? "");
   eleventyConfig.addFilter("withoutSlash", (path) => path.replace(/\/$/, ""));
 

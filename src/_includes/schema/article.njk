@@ -1,0 +1,16 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ title | json | safe }},
+  "description": {{ description | json | safe }},
+  "inLanguage": "da-DK",
+  "articleSection": {{ (category | categoryName(categories)) | json | safe }},
+  "url": "{{ page.url | absoluteUrl(site.url) }}",
+  "mainEntityOfPage": "{{ page.url | absoluteUrl(site.url) }}",
+  "image": "{{ site.ogImage | absoluteUrl(site.url) }}",
+  "dateModified": "{{ page.date | isoDate }}",
+  "author": { "@type": "Person", "@id": "{{ site.url }}/#nadja", "name": "Nadja Kuszon", "url": "{{ site.url }}/om-nadja/" },
+  "publisher": { "@type": "Person", "@id": "{{ site.url }}/#nadja", "name": "Nadja Kuszon" }
+}
+</script>

@@ -1,5 +1,0 @@
-{
-  "layout": "layouts/article.njk",
-  "tags": ["artikel"],
-  "ogType": "article"
-}

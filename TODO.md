@@ -86,3 +86,14 @@ De fire pakker bruger Nadjas egne fotos i en ensartet varm tone med gyldne himme
 | Kend dit år | Vindue i mørkt rum (`lys-vindue.jpg`) | Tolv månefaser om solen |
 
 - [ ] Nadja sendte også fotos af **solnedgang over havet**, **gardinet med bladskygger** og **cirklen af blade om lyset**, men de kom kun som visning i chatten og ikke som filer. Uploades de til `src/assets/img/`, kan de erstatte eller supplere billederne ovenfor.
+
+## SEO – næste skridt (kræver adgang, som kun I har)
+
+Teknisk SEO er på plads (titler under 60 tegn, unikke beskrivelser, canonical, sitemap med datoer, struktureret data på alle sider, brødkrummer, lokale skrifter, HTTPS og www → nadjakuszon.dk). Det her kan kun gøres af jer:
+
+- [ ] **Google Search Console:** Tilføj domænet `nadjakuszon.dk`, bekræft det med den TXT-record, Google giver jer (oprettes hos Gigahost under DNS), og indsend `https://nadjakuszon.dk/sitemap.xml`. Brug derefter "Undersøg URL" på forsiden og `/astrologisk-terapi/` og bed om indeksering.
+- [ ] **Bing Webmaster Tools:** Kan importere opsætningen direkte fra Search Console.
+- [ ] **Google Virksomhedsprofil:** Opret en profil som serviceområde-virksomhed (online/Sjælland, uden offentlig adresse) med link til siden. Det hjælper på søgninger som "astrolog" og "horoskoptydning".
+- [ ] **Anmeldelser:** Bed tilfredse klienter om en anmeldelse på Google-profilen – og om lov til at bruge et citat på siden (der findes endnu ingen anbefalinger om astrologi).
+- [ ] **Indhold om astrologi:** Kategorien "Astrologi" er stadig tom. 2–3 artikler om fx fødselshoroskopet, ascendanten eller transitter vil styrke siden mest af alt på søgninger om astrologi.
+- [ ] **Bloggen:** Afventer stadig beslutning om at rette stavefejl i titlerne ("reation", "kæretse") og samle/fjerne tynde artikler (se "Blogindlæg: afventer beslutning"). Den næsten tomme artikel "jeg-taler-ikke-om-mad" er sat til `noindex`, så den ikke trækker ned i Google, indtil der er taget stilling.

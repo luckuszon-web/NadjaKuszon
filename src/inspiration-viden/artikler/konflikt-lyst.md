@@ -1,4 +1,5 @@
 ---
+seoTitle: "Kommunikation, konflikter og lyst"
 title: "Kommunikation, konflikter og lyst -når ord (eller manglen på dem) skaber afstand."
 description: "Lyst handler ikke kun om kroppen -det handler også om, hvordan vi føler os mødt og forstået. Manglende kommunikation og uløste konflikter kan skabe…"
 category: "krop-kaerlighed-relationer"

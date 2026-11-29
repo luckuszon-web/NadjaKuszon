@@ -1,4 +1,5 @@
 ---
+seoTitle: "Lystforskelle i parforhold – helt normalt"
 title: "Lystforskelle i parforhold - helt normalt, men ofte misforstået!"
 description: "I ethvert parforhold vil der være forskel på lysten. Det er ikke en fejl, men en naturlig dynamik. Alligevel bliver det ofte den, der har mest spontan…"
 category: "krop-kaerlighed-relationer"

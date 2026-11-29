@@ -1,0 +1,6 @@
+Skrifterne i denne mappe er hentet fra Google Fonts og ligger lokalt af hensyn til hastighed og privatliv (GDPR).
+
+- Cormorant Garamond – Copyright The Cormorant Project Authors (https://github.com/CatharsisFonts/Cormorant)
+- Quicksand – Copyright The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily)
+
+Begge er udgivet under SIL Open Font License, Version 1.1: https://openfontlicense.org
