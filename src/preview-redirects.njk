@@ -10,7 +10,10 @@ eleventyExcludeFromCollections: true
 <head>
   <meta charset="utf-8">
   <title>Siden er flyttet</title>
+  {#- Ingen noindex på domænet: Google skal behandle siden som en permanent viderestilling (meta refresh 0 + canonical) og flytte den gamle adresses placering over til den nye. #}
+  {%- if env.preview %}
   <meta name="robots" content="noindex">
+  {%- endif %}
   <link rel="canonical" href="{{ r.til | absoluteUrl(site.url) }}">
   <meta http-equiv="refresh" content="0; url={{ r.til }}">
 </head>
