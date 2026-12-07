@@ -1,0 +1,50 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+{#- llms.txt (https://llmstxt.org): overblik til AI-assistenter. Genereres fra de samme data som siden, så priser og artikler altid er opdaterede. -#}
+# Nadja Kuszon – astrolog og personlig horoskoptydning
+
+> Nadja Kuszon tilbyder personlige horoskoptydninger online via Zoom på dansk. Tydningerne tager udgangspunkt i dit fødselshoroskop og – i "Kend dit år" – dine aktuelle transitter og progressioner. Hun har en terapeutisk baggrund som sexolog og parterapeut siden 2013, har arbejdet med mere end 200 horoskoper og er i gang med Astrologiens Fundament hos Astrologisk Institut.
+
+Vigtigt at vide:
+
+- Al astrologisk forberedelse er inkluderet i prisen. Tydningen foregår mundtligt på Zoom, og der medfølger ikke en skriftlig rapport.
+- Til en tydning skal hun bruge din fødselsdato, dit præcise fødselstidspunkt og dit fødested.
+- Tydningerne er ikke forudsigelser af en fastlagt fremtid, men et redskab til selvindsigt, bevidsthed og personlig udvikling. De erstatter ikke behandling hos psykolog, psykiater eller læge.
+- Sexologisk terapi, parterapi og vaginalterapi tilbydes ikke længere som selvstændige ydelser; baggrunden indgår i hendes måde at arbejde med horoskoper på.
+- {{ priser.moms }} Priserne er introduktionspriser i en periode, mens hun videreuddanner sig i astrologi.
+
+## Horoskoptydninger og priser
+
+{% for s in services -%}
+{%- set sub = s.subtitle if (s.subtitle | last) in "?.!" else s.subtitle + "." -%}
+- [{{ s.name | safe }}]({{ s.url | absoluteUrl(site.url) }}): {{ sub | safe }} {{ s.details | safe }}. {{ s.priceLabel }}: {{ s.priceDisplay }}{% if s.futurePriceDisplay %} (forventet fremtidig pris: {{ s.futurePriceDisplay }}){% endif %}{% if s.note %} {{ s.note | safe }}{% endif %}
+{% endfor %}
+## Foredrag og events
+
+- [Foredrag & events]({{ "/foredrag-og-events/" | absoluteUrl(site.url) }}): Foredrag og arrangementer til polterabender, runde fødselsdage, kvindegrupper og private selskaber, fx astrologisk polterabend og personlige minihoroskoper.
+{% for t in priser.tillaeg -%}
+- {{ t.navn | safe }}{% if t.detalje %} ({{ t.detalje | safe }}){% endif %}: {{ t.pris | safe }}
+{% endfor %}
+## Sider
+
+- [Forside]({{ "/" | absoluteUrl(site.url) }}): Personlig horoskoptydning – overblik over de fire tydninger.
+- [Personlig horoskoptydning]({{ "/astrologisk-terapi/" | absoluteUrl(site.url) }}): Beskrivelse af alle tydninger, hvordan en tydning foregår, introduktionspriser og ofte stillede spørgsmål.
+- [Priser]({{ "/priser/" | absoluteUrl(site.url) }}): Prisoversigt, betaling og afbudsregler.
+- [Om Nadja]({{ "/om-nadja/" | absoluteUrl(site.url) }}): Baggrund, tilgang og uddannelser.
+- [Kontakt og booking]({{ "/kontakt/" | absoluteUrl(site.url) }}): Book via formularen, sms eller telefon på {{ site.phoneDisplay }} eller e-mail {{ site.email }}.
+
+## Viden og inspiration
+{% for c in collections.kategorisider %}
+### {{ c.name | safe }}
+
+{% for a in c.artikler -%}
+- [{{ a.data.title | safe }}]({{ a.url | absoluteUrl(site.url) }}): {{ a.data.description | safe }}
+{% endfor -%}
+{% endfor %}
+## Optional
+
+- [Privatlivspolitik]({{ "/privatlivspolitik/" | absoluteUrl(site.url) }})
+- [Sitemap]({{ "/sitemap.xml" | absoluteUrl(site.url) }})
+- Virksomhed: {{ site.legalName }}, CVR {{ site.cvr }}

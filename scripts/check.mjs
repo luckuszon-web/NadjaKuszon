@@ -120,6 +120,17 @@ for (const m of css.matchAll(/(^|[;{\s])color:\s*var\(--gold[^)]*\)/g)) fail(`CS
 const sitemap = fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8");
 if ((sitemap.match(/<url>/g) || []).length !== (sitemap.match(/<lastmod>/g) || []).length) fail("sitemap.xml: ikke alle URL'er har <lastmod>");
 
+// 6c. llms.txt findes, har alle ydelser og ingen HTML-escaping
+const llmsPath = path.join(SITE, "llms.txt");
+if (!fs.existsSync(llmsPath)) fail("llms.txt mangler");
+else {
+  const llms = fs.readFileSync(llmsPath, "utf8");
+  if (/&amp;|&quot;|&#/.test(llms)) fail("llms.txt indeholder HTML-escapede tegn");
+  for (const s of JSON.parse(fs.readFileSync(path.resolve("src/_data/services.json"), "utf8"))) {
+    if (!llms.includes(s.name)) fail(`llms.txt mangler ydelsen ${s.name}`);
+  }
+}
+
 // 7. Viderestillinger: simulér _redirects som Netlify og test alle gamle URL'er
 const rules = fs.readFileSync(path.join(SITE, "_redirects"), "utf8").split("\n")
   .filter((l) => l.trim() && !l.startsWith("#")).map((l) => l.trim().split(/\s+/));

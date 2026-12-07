@@ -29,6 +29,7 @@ npm run build:domain # den rigtige side på nadjakuszon.dk → docs/ (med CNAME)
 | `scripts/check.mjs` | Automatisk tjek: titler, H1, menu, links, JSON-LD, pladsholdere, gamle ydelser og alle gamle URL'er |
 | `docs/` | Bygget preview til GitHub Pages (genereres, redigér ikke direkte) |
 | `tekstarkiv/` | Word-arkiv med alle tekster fra den gamle side |
+| `src/llms.txt.njk` | `/llms.txt` – overblik til AI-assistenter (llmstxt.org), genereres automatisk fra ydelser, priser og artikler |
 
 ## Sådan redigerer du
 
